@@ -9,7 +9,7 @@ Run: python ner_pipeline.py
 
 import unicodedata
 
-import unicodedata
+
 
 import pandas as pd
 import numpy as np

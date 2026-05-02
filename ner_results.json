@@ -1,0 +1,131 @@
+[
+  {
+    "model": "spaCy xx_ent_wiki_sm",
+    "language": "English",
+    "texts_processed": 20,
+    "total_entities": 93,
+    "no_entity_rate": "0/20",
+    "avg_density": 7.67,
+    "type_counts": {
+      "MISC": 15,
+      "PERSON": 12,
+      "ORG": 39,
+      "GPE": 27
+    },
+    "examples": {
+      "MISC": [
+        "IPCC",
+        "Sixth Assessment Report",
+        "NDCs"
+      ],
+      "PERSON": [
+        "Celsius",
+        "Antonio Guterres",
+        "Ajay Banga"
+      ],
+      "ORG": [
+        "COP",
+        "United Arab Emirates",
+        "World Bank"
+      ],
+      "GPE": [
+        "COP28",
+        "Dubai",
+        "South Asia"
+      ]
+    }
+  },
+  {
+    "model": "spaCy xx_ent_wiki_sm",
+    "language": "Arabic",
+    "texts_processed": 20,
+    "total_entities": 20,
+    "no_entity_rate": "5/20",
+    "avg_density": 2.18,
+    "type_counts": {
+      "PERSON": 9,
+      "MISC": 7,
+      "ORG": 2,
+      "GPE": 2
+    },
+    "examples": {
+      "PERSON": [
+        "وأكد التقرير",
+        "وأكد وزير",
+        "ويرتبط"
+      ],
+      "MISC": [
+        "وقّع الأردن",
+        "وتهدف",
+        "يُدار"
+      ],
+      "ORG": [
+        "دول",
+        "وثّق"
+      ],
+      "GPE": [
+        "ويمثل",
+        "قدّر"
+      ]
+    }
+  },
+  {
+    "model": "HF xlm-roberta-wikiann",
+    "language": "English",
+    "texts_processed": 20,
+    "total_entities": 93,
+    "no_entity_rate": "0/20",
+    "avg_density": 7.67,
+    "type_counts": {
+      "PERSON": 10,
+      "ORG": 55,
+      "GPE": 28
+    },
+    "examples": {
+      "PERSON": [
+        "Antonio Guterres",
+        "United Arab Emirates",
+        "cy"
+      ],
+      "ORG": [
+        "COP",
+        "COP",
+        "World Bank"
+      ],
+      "GPE": [
+        "Dubai",
+        "Sub-Saharan Africa",
+        "South Asia"
+      ]
+    }
+  },
+  {
+    "model": "HF xlm-roberta-wikiann",
+    "language": "Arabic",
+    "texts_processed": 20,
+    "total_entities": 64,
+    "no_entity_rate": "0/20",
+    "avg_density": 6.99,
+    "type_counts": {
+      "ORG": 33,
+      "GPE": 29,
+      "PERSON": 2
+    },
+    "examples": {
+      "ORG": [
+        "الهيئة الحكومية الدولية المعنية بتغير المناخ",
+        "البنك الدولي",
+        "مؤتمر الأطراف الثامن والعشرين"
+      ],
+      "GPE": [
+        "الأردن",
+        "وادي الأردن",
+        "دبي"
+      ],
+      "PERSON": [
+        "البيئة الأردن",
+        "دان"
+      ]
+    }
+  }
+]

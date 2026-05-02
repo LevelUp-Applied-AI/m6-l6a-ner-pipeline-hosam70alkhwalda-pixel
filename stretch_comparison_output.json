@@ -1,0 +1,92 @@
+{
+  "evaluation_method": "overlap-based: predicted span must overlap gold span with same label",
+  "evaluated_on": "10 gold-annotated texts (text_ids [1, 2, 3, 4, 5, 6, 7, 8, 9, 10])",
+  "baseline": {
+    "precision": 0.5294,
+    "recall": 0.5217,
+    "f1": 0.5255,
+    "tp": 36,
+    "fp": 32,
+    "fn": 33,
+    "counts": {
+      "ORG": 275,
+      "EVENT": 8,
+      "DATE": 305,
+      "QUANTITY": 102,
+      "PERSON": 205,
+      "GPE": 193,
+      "CARDINAL": 255,
+      "MONEY": 63,
+      "LOC": 93,
+      "PERCENT": 138,
+      "ORDINAL": 9,
+      "FAC": 13,
+      "WORK_OF_ART": 6,
+      "NORP": 36,
+      "PRODUCT": 18,
+      "TIME": 8,
+      "LAW": 5
+    }
+  },
+  "ruler_before_ner": {
+    "precision": 0.5714,
+    "recall": 0.5797,
+    "f1": 0.5755,
+    "tp": 40,
+    "fp": 30,
+    "fn": 29,
+    "counts": {
+      "ORG": 276,
+      "EVENT": 5,
+      "DATE": 305,
+      "QUANTITY": 242,
+      "PERSON": 205,
+      "GPE": 192,
+      "CARDINAL": 255,
+      "MONEY": 63,
+      "LOC": 93,
+      "LAW": 12,
+      "CLIMATE_EVENT": 4,
+      "ORDINAL": 9,
+      "FAC": 12,
+      "WORK_OF_ART": 6,
+      "NORP": 36,
+      "PRODUCT": 18,
+      "PERCENT": 19,
+      "TIME": 8
+    }
+  },
+  "ruler_after_ner": {
+    "precision": 0.5362,
+    "recall": 0.5362,
+    "f1": 0.5362,
+    "tp": 37,
+    "fp": 32,
+    "fn": 32,
+    "counts": {
+      "ORG": 279,
+      "EVENT": 8,
+      "DATE": 305,
+      "QUANTITY": 102,
+      "PERSON": 205,
+      "GPE": 193,
+      "CARDINAL": 255,
+      "MONEY": 63,
+      "LOC": 93,
+      "PERCENT": 138,
+      "CLIMATE_EVENT": 2,
+      "ORDINAL": 9,
+      "FAC": 13,
+      "WORK_OF_ART": 6,
+      "NORP": 36,
+      "PRODUCT": 18,
+      "TIME": 8,
+      "LAW": 5
+    }
+  },
+  "delta_before_vs_baseline": {
+    "precision": 0.042,
+    "recall": 0.058,
+    "f1": 0.05
+  }
+}
